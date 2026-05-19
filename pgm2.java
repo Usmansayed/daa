@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
-public class pgm2 {
+public class HorspoolStringMatching {
 
     static int SIZE = 256;
 

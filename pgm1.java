@@ -15,7 +15,6 @@ class Edge implements Comparable<Edge> {
     }
 }
 
-
 class DisjointSet {
 
     int parent[];
@@ -48,7 +47,7 @@ class DisjointSet {
 }
 
 
-public class pgm1 {
+public class KruskalMST {
 
     public static void main(String[] args) {
 
@@ -60,9 +59,7 @@ public class pgm1 {
         System.out.print("Enter number of edges: ");
         int E = sc.nextInt();
 
-
         ArrayList<Edge> edges = new ArrayList<>();
-
 
         System.out.println("Enter source destination weight:");
 
@@ -75,23 +72,15 @@ public class pgm1 {
             edges.add(new Edge(s, d, w));
         }
 
-
-
         Collections.sort(edges);
 
-
-
-        // Create disjoint set for cycle detection
         DisjointSet ds = new DisjointSet(V);
 
         int totalCost = 0;
 
         int edgeCount = 0;
 
-
         System.out.println("\nMinimum Spanning Tree:\n");
-
-
 
         for (Edge edge : edges) {
 
@@ -99,29 +88,15 @@ public class pgm1 {
 
             int pd = ds.find(edge.destination);
 
-
-
             if (ps != pd) {
-
 
                 ds.union(ps, pd);
 
-
-
-                System.out.println(
-                        edge.source + " --> " +
-                        edge.destination +
-                        " Cost: " + edge.weight);
-
-
+                System.out.println( edge.source + " --> " + edge.destination + " Cost: " + edge.weight);
 
                 totalCost += edge.weight;
 
-
-
                 edgeCount++;
-
-
 
                 if (edgeCount == V - 1) {
                     break;

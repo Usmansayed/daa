@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class pgm3 {
+public class FloydWarshall {
 
     void floyd(int arr[][], int n) {
 
@@ -51,7 +51,7 @@ public class pgm3 {
             }
         }
 
-        pgm3 obj = new pgm3();
+        FloydWarshall obj = new FloydWarshall();
 
         long start = System.nanoTime();
 
@@ -64,7 +64,5 @@ public class pgm3 {
         System.out.println("\nTime Complexity: O(n³)");
 
         System.out.println("Space Complexity: O(n²)");
-
-        sc.close();
     }
 }

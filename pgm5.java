@@ -10,7 +10,7 @@ class Edge {
     }
 }
 
-public class pgm5 {
+public class BellmanFord {
 
     public static void bellmanFord(Edge[] edges, int V, int E, int source) {
 

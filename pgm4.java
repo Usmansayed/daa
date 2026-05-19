@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class pgm4 {
+public class KnapsackDP {
 
     public static void main(String[] args) {
 

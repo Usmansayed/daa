@@ -1,4 +1,4 @@
-public class pgm6 {
+public class NQueens {
 
     final int N = 4;
 
@@ -60,7 +60,7 @@ public class pgm6 {
 
     public static void main(String[] args) {
 
-        pgm6 queen = new pgm6();
+        NQueens queen = new NQueens();
 
         queen.solveNQ();
     }
